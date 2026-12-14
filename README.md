@@ -31,7 +31,7 @@
 
 ## Quick Start (Zero Config · 30 Seconds)
 
-**No `.env`, no API key, no Python, no Docker required.**
+**Requires only Node.js 20+ and npm. No `.env`, no API key, no Python, no Docker.**
 
 ```bash
 git clone https://github.com/waylean/tuiyan.git
